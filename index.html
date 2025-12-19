@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aura AI — Support</title>
+  <meta name="description" content="Aura AI Support — billing help, troubleshooting, feedback, and wellbeing resources." />
+  <style>
+    :root{
+      --bg: #06070a;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.10);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --muted2: rgba(255,255,255,.55);
+      --border: rgba(255,255,255,.12);
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 22px;
+      --accent1: #8a5cff;
+      --accent2: #4de3ff;
+      --accent3: #67ffb5;
+      --max: 980px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 900px at 10% 10%, rgba(138,92,255,.18), transparent 60%),
+                  radial-gradient(1200px 900px at 90% 20%, rgba(77,227,255,.14), transparent 60%),
+                  radial-gradient(1200px 900px at 50% 100%, rgba(103,255,181,.10), transparent 60%),
+                  linear-gradient(180deg, #05060a 0%, #06070a 60%, #070812 100%);
+      overflow-x:hidden;
+    }
+
+    .wrap{
+      width:100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 36px 20px 56px;
+    }
+
+    /* Top bar */
+    .topbar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      border-radius: 999px;
+      box-shadow: 0 10px 40px rgba(0,0,0,.25);
+      backdrop-filter: blur(10px);
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width: 180px;
+    }
+    .logo{
+      width:38px;
+      height:38px;
+      border-radius: 14px;
+      background: radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.65), rgba(255,255,255,.15)),
+                  linear-gradient(135deg, rgba(138,92,255,.9), rgba(77,227,255,.85), rgba(103,255,181,.75));
+      box-shadow: 0 14px 35px rgba(138,92,255,.16);
+      border: 1px solid rgba(255,255,255,.20);
+    }
+    .brand h1{
+      font-size: 14px;
+      margin:0;
+      letter-spacing: .6px;
+      font-weight: 650;
+      text-transform: uppercase;
+    }
+    .brand p{
+      margin:0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .pill-links{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .pill{
+      padding:10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      text-decoration:none;
+      font-size: 13px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      white-space:nowrap;
+    }
+    .pill:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.07);
+      border-color: rgba(255,255,255,.18);
+    }
+
+    /* Hero */
+    .hero{
+      margin-top: 26px;
+      padding: 34px 26px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background: radial-gradient(700px 300px at 20% 0%, rgba(138,92,255,.18), transparent 60%),
+                  radial-gradient(700px 300px at 80% 20%, rgba(77,227,255,.12), transparent 60%),
+                  radial-gradient(700px 300px at 50% 100%, rgba(103,255,181,.10), transparent 65%);
+      pointer-events:none;
+    }
+    .hero-inner{
+      position:relative;
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .hero h2{
+      font-size: 34px;
+      line-height: 1.06;
+      margin: 0 0 10px 0;
+      letter-spacing: -0.8px;
+    }
+    .hero p{
+      margin: 0 0 18px 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .cta-row{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      text-decoration:none;
+      font-size: 14px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.09);
+      border-color: rgba(255,255,255,.22);
+    }
+    .btn.primary{
+      border: 1px solid rgba(255,255,255,.18);
+      background: linear-gradient(135deg, rgba(138,92,255,.85), rgba(77,227,255,.55));
+      box-shadow: 0 18px 45px rgba(138,92,255,.18);
+    }
+    .btn.primary:hover{
+      background: linear-gradient(135deg, rgba(138,92,255,.95), rgba(77,227,255,.60));
+    }
+
+    .hero-card{
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: rgba(0,0,0,.25);
+      padding: 16px;
+      backdrop-filter: blur(10px);
+    }
+    .hero-card .label{
+      font-size: 12px;
+      color: var(--muted2);
+      text-transform: uppercase;
+      letter-spacing: .9px;
+      margin-bottom: 8px;
+    }
+    .hero-card .big{
+      font-size: 16px;
+      margin: 0 0 6px 0;
+      font-weight: 650;
+    }
+    .hero-card .small{
+      margin:0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.85);
+    }
+
+    /* Main grid */
+    .grid{
+      margin-top: 22px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .card{
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.045);
+      box-shadow: 0 16px 50px rgba(0,0,0,.35);
+      padding: 18px 18px 16px;
+    }
+    .card h3{
+      margin: 0 0 10px 0;
+      font-size: 16px;
+      letter-spacing: -.2px;
+    }
+    .card p{
+      margin: 0 0 10px 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .list{
+      margin: 12px 0 0 0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap: 10px;
+    }
+    .li{
+      padding: 12px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+    }
+    .dot{
+      width:10px; height:10px;
+      margin-top: 6px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(138,92,255,.9), rgba(77,227,255,.75));
+      flex: 0 0 auto;
+    }
+    .li strong{
+      display:block;
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+    .li span{
+      display:block;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Safety box */
+    .safety{
+      grid-column: 1 / -1;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.14);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      padding: 18px;
+      position:relative;
+      overflow:hidden;
+    }
+    .safety:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background: radial-gradient(900px 200px at 10% 10%, rgba(255,80,170,.10), transparent 60%),
+                  radial-gradient(900px 200px at 90% 20%, rgba(255,200,80,.08), transparent 60%);
+      pointer-events:none;
+    }
+    .safety-inner{ position:relative; }
+    .safety h3{ margin:0 0 8px 0; }
+    .safety p{ margin:0; color: var(--muted); font-size:14px; line-height:1.5; }
+
+    /* Footer */
+    footer{
+      margin-top: 22px;
+      padding: 18px 2px 0;
+      color: var(--muted2);
+      font-size: 12px;
+      display:flex;
+      justify-content:space-between;
+      gap: 12px;
+      flex-wrap:wrap;
+    }
+    footer a{
+      color: rgba(255,255,255,.70);
+      text-decoration:none;
+      border-bottom: 1px solid rgba(255,255,255,.20);
+    }
+    footer a:hover{ color: rgba(255,255,255,.92); }
+
+    /* Responsive */
+    @media (max-width: 860px){
+      .hero-inner{ grid-template-columns: 1fr; }
+      .grid{ grid-template-columns: 1fr; }
+      .brand{ min-width: unset; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Aura AI</h1>
+          <p>Support</p>
+        </div>
+      </div>
+
+      <div class="pill-links">
+        <a class="pill" href="mailto:support@auraai.app?subject=Aura%20AI%20Support%20Request">Email Support</a>
+        <a class="pill" href="#billing">Billing</a>
+        <a class="pill" href="#troubleshooting">Troubleshooting</a>
+        <a class="pill" href="#legal">Legal</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <h2>Aura AI — Support</h2>
+          <p>
+            Need help with your subscription, app issues, or feedback? We’re here.
+            For the fastest support, email us and include your device + iOS version.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="mailto:support@auraai.app?subject=Aura%20AI%20Support%20Request&body=Hi%20Aura%20AI%20Support%2C%0A%0AWhat%20I%20need%20help%20with%3A%0A%0ADevice%20model%3A%0AiOS%20version%3A%0AAura%20AI%20version%3A%0A%0ASteps%20to%20reproduce%20(if%20bug)%3A%0A%0AThank%20you!">Contact Support</a>
+            <a class="btn" href="#troubleshooting">Quick Fixes</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="label">Typical response time</div>
+          <p class="big">24–48 hours <span class="kbd">Mon–Fri</span></p>
+          <p class="small">
+            For billing issues, include the Apple ID purchase receipt screenshot (if you have it) and your app version.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card" id="troubleshooting">
+        <h3>App Issues</h3>
+        <p>If the app isn’t loading, crashes, or feels stuck, try these first.</p>
+
+        <ul class="list">
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Force close & reopen</strong>
+              <span>Close Aura AI fully, then reopen it.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Check internet connection</strong>
+              <span>Try switching Wi-Fi ↔ cellular and retry.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Update iOS + Aura AI</strong>
+              <span>Install the latest iOS and app updates.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Reinstall if needed</strong>
+              <span>Delete and reinstall Aura AI (make sure purchases can be restored).</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card" id="billing">
+        <h3>Subscription & Billing</h3>
+        <p>Most billing is handled by Apple. Here are the fastest solutions.</p>
+
+        <ul class="list">
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Restore purchases</strong>
+              <span>In Aura AI, tap <em>Restore</em> on the paywall or in Settings (if available).</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Manage or cancel subscription</strong>
+              <span>Open iOS Settings → Apple ID → Subscriptions → Aura AI.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Charged but not unlocked</strong>
+              <span>Email support with your device + iOS + app version and what you tapped when it happened.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Refund requests</strong>
+              <span>Refunds are requested through Apple’s purchase support flow.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Requests & Feedback</h3>
+        <p>We love feature ideas — tell us what would make Aura AI feel even more premium.</p>
+
+        <ul class="list">
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Feature Requests</strong>
+              <span>Tell us the feature + why it matters + when you’d use it.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>UI / Experience Feedback</strong>
+              <span>Send screenshots and what you expected to happen.</span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Partnerships / Press</strong>
+              <span>Email support with subject line “Partnership”.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card" id="appinfo">
+        <h3>App Info</h3>
+        <p>Include this information when contacting support (it speeds everything up).</p>
+        <ul class="list">
+          <li class="li"><span class="dot"></span><div><strong>App</strong><span>Aura AI</span></div></li>
+          <li class="li"><span class="dot"></span><div><strong>Platform</strong><span>iOS</span></div></li>
+          <li class="li"><span class="dot"></span><div><strong>Version</strong><span>v1.0</span></div></li>
+          <li class="li"><span class="dot"></span><div><strong>Support Email</strong><span><a style="color:rgba(255,255,255,.9)" href="mailto:support@auraai.app">support@auraai.app</a></span></div></li>
+        </ul>
+      </div>
+
+      <div class="safety">
+        <div class="safety-inner">
+          <h3>Wellness & Safety</h3>
+          <p>
+            Aura AI is designed to support stress management and everyday wellbeing. It is not a medical device and does not provide medical advice.
+            If you or someone else may be in danger or needs immediate help:
+            <br><br>
+            <strong>US/Canada:</strong> Call or text <strong>988</strong> (Suicide & Crisis Lifeline) •
+            <strong>Emergency:</strong> Call <strong>911</strong> (or your local emergency number).
+          </p>
+        </div>
+      </div>
+
+      <div class="card" id="legal">
+        <h3>Legal</h3>
+        <p>Add your policy links here (Apple usually expects these).</p>
+        <ul class="list">
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Privacy Policy</strong>
+              <span><a style="color:rgba(255,255,255,.9)" href="#" title="Replace this link">Add your Privacy Policy link</a></span>
+            </div>
+          </li>
+          <li class="li">
+            <span class="dot"></span>
+            <div>
+              <strong>Terms of Use</strong>
+              <span><a style="color:rgba(255,255,255,.9)" href="#" title="Replace this link">Add your Terms link</a></span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Aura AI</div>
+      <div>
+        <a href="mailto:support@auraai.app?subject=Aura%20AI%20Support%20Request">support@auraai.app</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
